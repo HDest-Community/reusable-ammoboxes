@@ -110,6 +110,7 @@ class ReusableAmmoboxesSpawnHandler : EventHandler {
         addItem('HD3006BoxPickup',         'Reusable3006Box',           'ThirtyAughtSixAmmo',   10, "TEN7A0", "7RNDA0");
         addItem('BirdshotShellBoxPickup',  'ReusableBirdshotShellBox',  'HDBirdshotShellAmmo',   4, "BSH4A0", "BSHLA0");
         addItem('ExplosiveShellBoxPickup', 'ReusableExplosiveShellBox', 'HDExplosiveShellAmmo',  4, "XLS4A0", "XLS1A0");
+        addItem('FlechetteShellBoxPickup', 'ReusableFlechetteShellBox', 'HDFlechetteShellAmmo',  4, "SHF4A0", "SHF1A0");
         addItem('FlareShellBoxPickup',     'ReusableFlareBox',          'HDFlareAmmo',           4, "FLA4A0", "FLARA0");
         addItem('LLShellBoxPickup',        'ReusableLessLethalBox',     'HDLLShellAmmo',         4, "LLS4A0", "LLS1A0");
         addItem('SlugBoxPickup',           'ReusableSlugBox',           'HDSlugAmmo',            4, "SLUGA0", "SLG1A0");
