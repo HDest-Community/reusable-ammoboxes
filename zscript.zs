@@ -9,29 +9,30 @@ const HDLD_REUSABLE_RKT_BOX            = "rbx";
 const HDLD_REUSABLE_SHELL_BOX          = "sbx";
 
 // HDBulletLib Loadout Codes
-const HDLD_REUSABLE_4GSHELL_BOX        = "4bx";
-// const HDLD_REUSABLE_4GSLUG_BOX         = "gbx";
-const HDLD_REUSABLE_500H_BOX           = "hbx";
-const HDLD_REUSABLE_500L_BOX           = "lbx";
-const HDLD_REUSABLE_5MM_BOX            = "bbx";
 const HDLD_REUSABLE_069_BOX            = "ybx";
+const HDLD_REUSABLE_10MM_BOX           = "0bx";
+const HDLD_REUSABLE_20MM_BOX           = "2bx";
+const HDLD_REUSABLE_3006_BOX           = "zbx";
 const HDLD_REUSABLE_300SAVAGE_BOX      = "vbx";
 const HDLD_REUSABLE_420_BOX            = "ibx";
 const HDLD_REUSABLE_45ACP_BOX          = "pbx";
 const HDLD_REUSABLE_45LC_BOX           = "cbx";
-const HDLD_REUSABLE_NDM_BOX            = "nbx";
+const HDLD_REUSABLE_4GSHELL_BOX        = "4bx";
+// const HDLD_REUSABLE_4GSLUG_BOX         = "gbx";
+const HDLD_REUSABLE_500H_BOX           = "hbx";
+const HDLD_REUSABLE_500L_BOX           = "lbx";
 const HDLD_REUSABLE_50AM_BOX           = "mbx";
-const HDLD_REUSABLE_6MMFLECHETTE_BOX   = "6bx";
-const HDLD_REUSABLE_10MM_BOX           = "0bx";
-const HDLD_REUSABLE_20MM_BOX           = "2bx";
-const HDLD_REUSABLE_FLARE_BOX          = "fbx";
-const HDLD_REUSABLE_LESSLETHAL_BOX     = "gbx";
-const HDLD_REUSABLE_762TOKAREV_BOX     = "tbx";
-const HDLD_REUSABLE_3006_BOX           = "zbx";
-const HDLD_REUSABLE_BIRDSHOT_BOX       = "dbx";
 const HDLD_REUSABLE_50OMG_BOX          = "obx";
-const HDLD_REUSABLE_SLUG_BOX           = "ubx";
+const HDLD_REUSABLE_5MM_BOX            = "bbx";
+const HDLD_REUSABLE_6MMFLECHETTE_BOX   = "6bx";
+const HDLD_REUSABLE_762TOKAREV_BOX     = "tbx";
+const HDLD_REUSABLE_BIRDSHOT_BOX       = "dbx";
 const HDLD_REUSABLE_EXPLOSIVESHELL_BOX = "xbx";
+const HDLD_REUSABLE_FLARE_BOX          = "fbx";
+const HDLD_REUSABLE_FLECHETTESHELL_BOX = "ebx";
+const HDLD_REUSABLE_LESSLETHAL_BOX     = "gbx";
+const HDLD_REUSABLE_NDM_BOX            = "nbx";
+const HDLD_REUSABLE_SLUG_BOX           = "ubx";
 
 // Base Classes
 #include "zscript/reusableammoboxes/reusableAmmoBox.zs"
@@ -70,3 +71,4 @@ const HDLD_REUSABLE_EXPLOSIVESHELL_BOX = "xbx";
 #include "zscript/reusableammoboxes/HDBulletLib/birdshotShellBox.zs"
 #include "zscript/reusableammoboxes/HDBulletLib/slugBox.zs"
 #include "zscript/reusableammoboxes/HDBulletLib/explosiveShellBox.zs"
+#include "zscript/reusableammoboxes/HDBulletLib/12gaFlechetteShellBox.zs"
