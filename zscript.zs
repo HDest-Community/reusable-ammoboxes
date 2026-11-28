@@ -71,3 +71,4 @@ const HDLD_REUSABLE_SLUG_BOX           = "ubx";
 #include "zscript/reusableammoboxes/HDBulletLib/birdshotShellBox.zs"
 #include "zscript/reusableammoboxes/HDBulletLib/slugBox.zs"
 #include "zscript/reusableammoboxes/HDBulletLib/explosiveShellBox.zs"
+#include "zscript/reusableammoboxes/HDBulletLib/12gaFlechetteShellBox.zs"
