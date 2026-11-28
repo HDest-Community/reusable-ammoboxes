@@ -147,8 +147,6 @@ class ReusableAmmoboxesSpawnHandler : EventHandler {
         // If thing spawned is blacklisted, quit
         foreach (bl : thingBlacklist) if (e.thing is bl) return;
 
-        name candidateName = e.thing.getClassName();
-
         // If thing spawned is not an instance of HDUPK, quit
         let item = HDUPK(e.thing);
         if (!item) return;
@@ -156,9 +154,9 @@ class ReusableAmmoboxesSpawnHandler : EventHandler {
         // If the map just initialized, replace with reusable boxes.
         // Otherwise handle dropping split pickups.
         if (HDCore.isPreSpawn()) {
-            handleBoxSpawns(item, candidateName);
+            handleBoxSpawns(item);
         } else {
-            handleDroppedAmmoboxes(item, candidateName);
+            handleDroppedAmmoboxes(item);
         }
     }
 
@@ -174,10 +172,10 @@ class ReusableAmmoboxesSpawnHandler : EventHandler {
         }
     }
 
-    private void handleBoxSpawns(HDUPK item, name candidateName) {
+    private void handleBoxSpawns(HDUPK item) {
         // Iterate through the list of ammo candidates for spawned item.
         foreach (itemSpawn : itemSpawnList) {
-            if (itemSpawn.spawnName == candidateName) {
+            if (itemSpawn.spawnName == item.getClassName()) {
 
                 if (Actor.spawn(itemSpawn.replaceName, item.pos)) {
                 
@@ -191,11 +189,11 @@ class ReusableAmmoboxesSpawnHandler : EventHandler {
         }
     }
 
-    private void handleDroppedAmmoboxes(HDUPK item, name candidateName) {
+    private void handleDroppedAmmoboxes(HDUPK item) {
 
         // Iterate through the list of ammo candidates for spawned item.
         foreach (itemSpawn : itemSpawnList) {
-            if (itemSpawn.spawnName == candidateName) {
+            if (itemSpawn.spawnName == item.getClassName()) {
                 let r = Actor.spawn(itemSpawn.ammoName, item.pos);
                 let p = HDRoundAmmo(r);
 
@@ -204,12 +202,12 @@ class ReusableAmmoboxesSpawnHandler : EventHandler {
                     p.amount = item.amount;
                     p.vel = item.vel;
 
-                    p.splitPickupBoxableRound(itemSpawn.bundleSize, -1, candidateName, itemSpawn.bundleSprite, itemSpawn.roundSprite);
+                    p.splitPickupBoxableRound(itemSpawn.bundleSize, -1, itemSpawn.spawnName, itemSpawn.bundleSprite, itemSpawn.roundSprite);
 
                     item.destroy();
                 } else {
                     // Otherwise, just replace the box
-                    handleBoxSpawns(item, candidateName);
+                    handleBoxSpawns(item);
 
                     r.destroy();
                 }
